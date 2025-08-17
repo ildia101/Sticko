@@ -1,0 +1,82 @@
+body{
+    font-family: 'Trebuchet MS', sans-serif;
+    background-image: url(/cork.jpg);
+    background-size: 5%;
+}
+
+.stickers{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.sticker{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    padding: 20px;
+    width: 250px;
+    height: 250px;
+    background-color: yellow;
+    box-shadow: 0 15px 25px 15px rgba(0, 0, 0, 0.8);
+}
+
+.pin{
+    width: 20%;
+    align-self: center;
+}
+
+.title{
+    font-weight: bold;
+    align-self: center;
+    margin-bottom: 20px;
+}
+
+.description{
+    overflow: hidden; 
+    overflow-wrap: break-word;
+    text-overflow: ellipsis;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 9;
+    line-clamp: 9;
+}
+
+#new_sticker-description{
+    resize: vertical;
+    margin-bottom: 20px;
+}
+
+#new_sticker-button {
+    margin-top: auto;
+}
+
+#modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#modal-sticker{
+    width: 600px;
+    height: 600px;
+    box-shadow: 0 0 25px 15px rgba(0, 0, 0, 0.8);
+}
+
+#modal-description{
+    -webkit-box-orient: unset;
+    -webkit-line-clamp: unset;
+    line-clamp: unset;
+}
+
+#modal-buttons {
+    margin: auto;
+}
